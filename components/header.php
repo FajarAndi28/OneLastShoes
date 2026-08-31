@@ -19,7 +19,7 @@
               <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
               <li class="scroll-to-section"><a href="#Tentang">Tentang</a></li>
               <li class="scroll-to-section"><a href="#services">Layanan</a></li>
-              <li class="scroll-to-section"><a href="#Paket">Paket</a></li>
+              <li class="scroll-to-section"><a href="#Paket">Pemesanan</a></li>
               <li class="scroll-to-section"><a href="#Testimoni">Testimoni</a></li>
               <li>
                 <div class="gradient-button">

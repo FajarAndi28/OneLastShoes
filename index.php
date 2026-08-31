@@ -47,7 +47,6 @@ https://templatemo.com/tm-570-chain-app-dev
 
   <?php include __DIR__ . '/components/header.php'; ?>
   <?php include __DIR__ . '/components/modal.php'; ?>
-  <?php include __DIR__ . '/components/chatbot.php'; ?>
 
   <main>
     <?php include __DIR__ . '/components/home.php'; ?>
@@ -58,7 +57,7 @@ https://templatemo.com/tm-570-chain-app-dev
   </main>
 
   <?php include __DIR__ . '/components/footer.php'; ?>
-
+  <?php include __DIR__ . '/components/chatbot.php'; ?>
 
   <script src="vendor/jquery/jquery.min.js"></script>
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

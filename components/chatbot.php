@@ -37,17 +37,17 @@
 
 
     #chatbot-wrapper {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    width: 380px;
-    height: 600px;
-    z-index: 9999;
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        width: 380px;
+        height: 600px;
+        z-index: 9999;
     }
 
     #chatbot-frame {
-    width: 100%;
-    height: 100%;
-    border: none;
+        width: 100%;
+        height: 100%;
+        border: none;
     }
 </style>

@@ -7,7 +7,7 @@
  */
 
 $host = 'localhost';
-$dbname = 'nama_database';
+$dbname = 'onelastshoes';
 $username = 'root';
 $password = '';
 
